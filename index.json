@@ -47,6 +47,19 @@
             "dsh": "^0.2.1-alpha.4"
           }
         }
+        ,
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797604535,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xypshot/dsh-llm-quota-board",
+            "commit": "e48528cf9aab67358cda54769008eb1decf0ecf8"
+          },
+          "engines": {
+            "dsh": "^0.2.1-alpha.4 || ^0.3.0-rc.4"
+          }
+        }
       ]
     }
   ]
